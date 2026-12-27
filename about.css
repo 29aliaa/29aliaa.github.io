@@ -70,7 +70,7 @@ flex-wrap: nowrap;
 .bio-text {
   position: relative;               
   font-family: 'Courier New', monospace;
-  font-size: 16px;
+  font-size: 14px;
   line-height: 1.6;
   color: rgb(255, 255, 255);
   text-align: center;
@@ -279,11 +279,6 @@ body * {
   .home-button {
     display: none;
   }
-}
-.profile-img:hover {
-  transform: scale(1.05) rotate(-1deg);
-  filter: brightness(1.1)
-          drop-shadow(0 12px 24px rgba(255, 105, 180, 0.4));
 }
 
 .envelope {

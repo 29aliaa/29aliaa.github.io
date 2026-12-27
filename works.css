@@ -1,6 +1,7 @@
 
 body {
-  background-color: #fce6f9;
+  background-color: 
+  #fce6f9;
   background-image: none;
   margin: 0;
   font-family: 'EB Garamond', serif;
@@ -306,7 +307,6 @@ img, img:hover, img:active, img:focus {
 
 .link-icon img:hover {
   transform: scale(1.2);
-  filter: brightness(1.1);
 }
 
 
@@ -321,11 +321,14 @@ img, img:hover, img:active, img:focus {
 }
 
 .writing-grid img {
+
   height: 120px;
   width: auto;
   object-fit: contain;
   display: block;
   margin: 0 auto 20px;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
 }
 
 .writing-item h3 {
@@ -339,46 +342,7 @@ img, img:hover, img:active, img:focus {
   text-align: center;
 }
 
-.link-icon img[src="ladybug.png"] {
-  width: 100px; 
-  height: auto;
-}
 
-.link-icon img[src="fox.png"] {
-  width: 135px; 
-  height: auto;
-}
-
-.link-icon img[src="red-panda.png"] {
-  width: 135px; 
-  height: auto;
-}
-
-
-
-.link-icon img[src="swan.png"] {
-  width: 210px; 
-  height: auto;
-}
-
-.link-icon img[src="lamb.png"] {
-  width: 120px;
-  height: auto;
-}
-
-.link-icon img[src="chinchilla.png"] {
-  width: 80px; 
-  height: auto;
-}
-
-.link-icon img[src="deer.webp"] {
-  width: 160px; 
-  height: auto;
-}
-.link-icon img[src="doggy.png"] {
-  width: 160px;
-  height: auto;
-}
 .writing-entry {
   display: flex;
   flex-direction: column;

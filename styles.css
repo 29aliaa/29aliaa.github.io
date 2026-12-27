@@ -29,19 +29,22 @@ body {
   text-align: center;
   border-radius: 10px;
   box-shadow: 0 0 30px rgba(0,0,0,0.3);
-  width: 40%;
-  max-width: 400px;
   box-sizing: border-box;
    transition: transform 0.2s ease-out;
   will-change: transform;
+  padding: 10px 10px 10px 10px; 
+  width: 100%;               /* Scales smoothly on smaller screens */
+  max-width: 400px;         /* Matches the larger card size in your second screenshot */
+  
 }
 
 
 .logo-img {
-  width: 400px;
   height: auto;
   display: block;
   margin: 0 auto 10px auto;
+   width: 100%;        /* Scales cleanly to fit inside the box's padding */
+  max-width: 400px;   /* Keeps it from getting oversized */
 }
 
 nav {
@@ -71,12 +74,15 @@ nav {
 
   width: auto; 
   justify-content: center;
+   border-radius: 9999px; 
+  padding: 10px 22px;    
+
   transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .nav-button:hover {
   transform: scale(1.05);
-  box-shadow: 0 0 12px #e85ce8;
+  box-shadow: 0 0 12px #000000;
 }
 
 
