@@ -1,7 +1,7 @@
 
 body {
   background-color: 
-  #fce6f9;
+  #ffdbfa;
   background-image: none;
   margin: 0;
   font-family: 'EB Garamond', serif;
@@ -110,10 +110,10 @@ html, body {
 }
 
 .buttons button:hover {
-  background-color: #ff389c;
+  background-color: #000000;
   transform: scale(1.2);
     opacity: 2;
-  box-shadow: 0 0 8px #e011d5;
+  box-shadow: 0 0 8px #000000;
   border-radius: 12px;
   transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
 }

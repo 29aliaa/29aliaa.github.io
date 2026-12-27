@@ -22,9 +22,9 @@ body {
 
 
 .center-box {
-  background-color: #fce6f9;
+  background-color: #ffdbfa;
   background-image: radial-gradient(#fcdff9 8%, transparent 8%);
-  background-size: 25px 25px;
+  background-size: 50px 50px;
     background-position: center; 
   text-align: center;
   border-radius: 10px;
@@ -33,7 +33,7 @@ body {
    transition: transform 0.2s ease-out;
   will-change: transform;
   padding: 10px 10px 10px 10px; 
-  width: 100%;               /* Scales smoothly on smaller screens */
+  width: 200%;               /* Scales smoothly on smaller screens */
   max-width: 400px;         /* Matches the larger card size in your second screenshot */
   
 }
