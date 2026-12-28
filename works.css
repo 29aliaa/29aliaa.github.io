@@ -726,5 +726,7 @@ position: absolute;
     height: 100%;
     object-fit: contain;
   }
-
+.ceramic-item:has(.img2):hover .img1 {
+  opacity: 0;
+}
 }

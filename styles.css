@@ -81,8 +81,7 @@ nav {
 }
 
 .nav-button:hover {
-  transform: scale(1.05);
-  box-shadow: 0 0 12px #000000;
+  transform: scale(1.15);
 }
 
 
